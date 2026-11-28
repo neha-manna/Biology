@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Artwork" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 362">
+  <defs>
+    <style>
+      .cls-1 {
+        stroke: #fff;
+        stroke-width: 6px;
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4, .cls-5, .cls-6 {
+        fill: none;
+      }
+
+      .cls-1, .cls-4 {
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+
+      .cls-2 {
+        stroke: #077ec3;
+        stroke-width: 27px;
+      }
+
+      .cls-2, .cls-3, .cls-5, .cls-6 {
+        stroke-miterlimit: 10;
+      }
+
+      .cls-7 {
+        letter-spacing: 0em;
+      }
+
+      .cls-3 {
+        stroke: #f79440;
+        stroke-width: 8px;
+      }
+
+      .cls-8 {
+        letter-spacing: 0em;
+      }
+
+      .cls-9 {
+        letter-spacing: 0em;
+      }
+
+      .cls-10 {
+        letter-spacing: 0em;
+      }
+
+      .cls-11 {
+        fill: #f7ebd1;
+      }
+
+      .cls-11, .cls-12 {
+        stroke-width: 0px;
+      }
+
+      .cls-13 {
+        letter-spacing: 0em;
+      }
+
+      .cls-14 {
+        letter-spacing: 0em;
+      }
+
+      .cls-12 {
+        fill: #593280;
+      }
+
+      .cls-4 {
+        stroke: #414042;
+      }
+
+      .cls-4, .cls-5, .cls-6 {
+        stroke-width: 4px;
+      }
+
+      .cls-15 {
+        letter-spacing: 0em;
+      }
+
+      .cls-16 {
+        letter-spacing: 0em;
+      }
+
+      .cls-5 {
+        stroke: #00b79d;
+      }
+
+      .cls-17 {
+        letter-spacing: 0em;
+      }
+
+      .cls-18 {
+        letter-spacing: -.03em;
+      }
+
+      .cls-19 {
+        letter-spacing: 0em;
+      }
+
+      .cls-20 {
+        letter-spacing: 0em;
+      }
+
+      .cls-21 {
+        letter-spacing: 0em;
+      }
+
+      .cls-22 {
+        letter-spacing: 0em;
+      }
+
+      .cls-23 {
+        letter-spacing: 0em;
+      }
+
+      .cls-24 {
+        letter-spacing: 0em;
+      }
+
+      .cls-25 {
+        letter-spacing: 0em;
+      }
+
+      .cls-26 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-27 {
+        letter-spacing: 0em;
+      }
+
+      .cls-28 {
+        letter-spacing: 0em;
+      }
+
+      .cls-6 {
+        stroke: #ee3264;
+      }
+
+      .cls-29 {
+        letter-spacing: 0em;
+      }
+
+      .cls-30 {
+        letter-spacing: 0em;
+      }
+
+      .cls-31 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-32 {
+        letter-spacing: 0em;
+      }
+
+      .cls-33 {
+        letter-spacing: 0em;
+      }
+
+      .cls-34 {
+        fill: #414042;
+        font-family: VAGRoundedStd-Bold, 'VAG Rounded Std';
+        font-size: 18px;
+        font-weight: 700;
+      }
+
+      .cls-35 {
+        letter-spacing: 0em;
+      }
+
+      .cls-36 {
+        letter-spacing: 0em;
+      }
+
+      .cls-37 {
+        letter-spacing: 0em;
+      }
+
+      .cls-38 {
+        letter-spacing: 0em;
+      }
+
+      .cls-39 {
+        letter-spacing: 0em;
+      }
+
+      .cls-40 {
+        letter-spacing: .03em;
+      }
+
+      .cls-41 {
+        letter-spacing: 0em;
+      }
+    </style>
+  </defs>
+  <g>
+    <path class="cls-2" d="M206.27,247c-34,0-61.57-27.56-61.57-61.57s27.56-61.57,61.57-61.57h235.82c34,0,61.57,27.56,61.57,61.57s-27.56,61.57-61.57,61.57h-235.82Z"/>
+    <path class="cls-3" d="M206.27,247c-34,0-61.57-27.56-61.57-61.57s27.56-61.57,61.57-61.57h235.82c34,0,61.57,27.56,61.57,61.57s-27.56,61.57-61.57,61.57h-235.82Z"/>
+    <path class="cls-11" d="M206.27,247c-34,0-61.57-27.56-61.57-61.57s27.56-61.57,61.57-61.57h235.82c34,0,61.57,27.56,61.57,61.57s-27.56,61.57-61.57,61.57h-235.82Z"/>
+    <circle class="cls-12" cx="263.9" cy="146.82" r="9.61"/>
+    <circle class="cls-12" cx="172.15" cy="169.47" r="9.61"/>
+    <circle class="cls-12" cx="254.43" cy="224.39" r="9.61"/>
+    <circle class="cls-12" cx="342.59" cy="144.02" r="9.61"/>
+    <circle class="cls-12" cx="351.15" cy="229.98" r="9.61"/>
+    <circle class="cls-12" cx="445.83" cy="224.54" r="9.61"/>
+    <circle class="cls-12" cx="492.85" cy="189.16" r="9.61"/>
+    <circle class="cls-5" cx="227.03" cy="181.33" r="20.85"/>
+    <path class="cls-6" d="M315.71,208.84c-.35-9.9.88-22.58,8.29-29.93,3.82-3.78,10.12-8.08,15.43-9.05,4.6-.84,9.73.99,14.12,2.08,4.82,1.2,9.9,2.47,14.51,4.37,5.4,2.23,10.46,5.18,15.94,7.25,4.94,1.87,10.28,3.58,14.99,6,4.07,2.09,6.19,5.19,9.45,8.23,3.59,3.36,9.94,8,15.34,6.96.92-.18,1.9-1.07,2.5-1.73,2.65-2.88,4.06-6.96,6.93-9.73,3.39-3.28,10.21-4.38,14.26-1.79s5.26,8.87,8.1,12.64c4.03,5.35,8.67.83,11.64-3.2,6.47-8.79,10.95-19.63,11.39-30.59.47-11.56-12.62-18.68-22.31-21.34-6.65-1.82-18.46-3.99-22.54,3.72-1.36,2.58-1.39,5.39.51,7.71,2.69,3.28,6.92,4.45,8.78,8.48,1.69,3.66,1.22,6.39-2.21,8.72-7.58,5.14-14.58-.26-18.5-7.01-2.01-3.47-4.14-8.28-7.59-10.51-5.13-3.33-12.07-3.57-17.95-2.91-8.61.96-16.61,8.38-21.57,15.03-6.65,8.91-17.56,30.32-.19,33.35,7.25,1.26,16.31,3.58,21.99-2.67,6.29-6.93,4.23-20.98.55-28.56-6.9-14.2-29.29-27.44-42.6-13.47-4.83,5.07-7.56,10.85-6.46,18.01.81,5.3,2.66,10.9,2.34,16.34-.42,7.35-5.05,14.82-10.81,19.22s-16,5.09-21.66-.07c-1.01-.92-1.54-1.49-2.66-5.54Z"/>
+  </g>
+  <g>
+    <text class="cls-34" transform="translate(194.94 62.6)"><tspan class="cls-31" x="0" y="0">C</tspan><tspan class="cls-10" x="10.76" y="0">e</tspan><tspan class="cls-29" x="20.58" y="0">l</tspan><tspan x="24.71" y="0">l </tspan><tspan class="cls-37" x="33.53" y="0">m</tspan><tspan class="cls-15" x="48.95" y="0">e</tspan><tspan class="cls-19" x="58.75" y="0">m</tspan><tspan class="cls-14" x="74.19" y="0">b</tspan><tspan class="cls-13" x="84.58" y="0">r</tspan><tspan class="cls-23" x="90.55" y="0">a</tspan><tspan class="cls-36" x="100.99" y="0">n</tspan><tspan class="cls-7" x="111.07" y="0">e</tspan></text>
+    <g>
+      <line class="cls-1" x1="255.31" y1="116.44" x2="255.31" y2="69.1"/>
+      <line class="cls-4" x1="255.31" y1="116.44" x2="255.31" y2="69.1"/>
+    </g>
+  </g>
+  <g>
+    <text class="cls-34" transform="translate(196.01 320.64)"><tspan class="cls-33" x="0" y="0">P</tspan><tspan class="cls-24" x="9.96" y="0">l</tspan><tspan class="cls-19" x="14" y="0">a</tspan><tspan class="cls-32" x="24.43" y="0">s</tspan><tspan class="cls-21" x="32.26" y="0">m</tspan><tspan class="cls-35" x="47.68" y="0">i</tspan><tspan x="51.7" y="0">d</tspan></text>
+    <g>
+      <line class="cls-1" x1="227.03" y1="200.65" x2="227.03" y2="303.28"/>
+      <line class="cls-4" x1="227.03" y1="200.65" x2="227.03" y2="303.28"/>
+    </g>
+  </g>
+  <g>
+    <text class="cls-34" transform="translate(312.53 320.64)"><tspan class="cls-17" x="0" y="0">R</tspan><tspan class="cls-22" x="10.16" y="0">i</tspan><tspan class="cls-41" x="14.24" y="0">b</tspan><tspan class="cls-16" x="24.55" y="0">o</tspan><tspan class="cls-38" x="34.48" y="0">s</tspan><tspan class="cls-28" x="42.13" y="0">o</tspan><tspan class="cls-37" x="52.15" y="0">m</tspan><tspan x="67.58" y="0">e</tspan></text>
+    <g>
+      <line class="cls-1" x1="351.15" y1="236.44" x2="351.15" y2="303.28"/>
+      <line class="cls-4" x1="351.15" y1="236.44" x2="351.15" y2="303.28"/>
+    </g>
+  </g>
+  <g>
+    <text class="cls-34" transform="translate(358.75 62.6)"><tspan class="cls-18" x="0" y="0">C</tspan><tspan class="cls-40" x="10.45" y="0">y</tspan><tspan class="cls-9" x="19.65" y="0">t</tspan><tspan class="cls-24" x="24.99" y="0">o</tspan><tspan class="cls-30" x="35.05" y="0">p</tspan><tspan class="cls-8" x="45.47" y="0">l</tspan><tspan class="cls-27" x="49.51" y="0">a</tspan><tspan class="cls-32" x="59.95" y="0">s</tspan><tspan x="67.77" y="0">m</tspan></text>
+    <g>
+      <line class="cls-1" x1="400.31" y1="132.29" x2="400.31" y2="69.1"/>
+      <line class="cls-4" x1="400.31" y1="132.29" x2="400.31" y2="69.1"/>
+    </g>
+  </g>
+  <g>
+    <text class="cls-34" transform="translate(20.68 188.26)"><tspan class="cls-31" x="0" y="0">C</tspan><tspan class="cls-10" x="10.76" y="0">e</tspan><tspan class="cls-29" x="20.58" y="0">l</tspan><tspan x="24.71" y="0">l </tspan><tspan class="cls-26" x="33.53" y="0">w</tspan><tspan class="cls-25" x="47.29" y="0">al</tspan><tspan x="61.88" y="0">l</tspan></text>
+    <g>
+      <line class="cls-1" x1="131.13" y1="182.28" x2="93.07" y2="182.28"/>
+      <line class="cls-4" x1="131.13" y1="182.28" x2="93.07" y2="182.28"/>
+    </g>
+  </g>
+  <g>
+    <text class="cls-34" transform="translate(545.04 164.48)"><tspan class="cls-39" x="0" y="0">D</tspan><tspan class="cls-20" x="12.02" y="0">N</tspan><tspan x="24.26" y="0">A </tspan><tspan class="cls-8" x="40.43" y="0">l</tspan><tspan class="cls-13" x="44.47" y="0">o</tspan><tspan class="cls-24" x="54.45" y="0">o</tspan><tspan x="64.5" y="0">p</tspan></text>
+    <g>
+      <line class="cls-1" x1="537.65" y1="161.15" x2="478.15" y2="161.15"/>
+      <line class="cls-4" x1="537.65" y1="161.15" x2="478.15" y2="161.15"/>
+    </g>
+  </g>
+</svg>
